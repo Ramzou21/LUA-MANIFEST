@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUAMANIFEST - Logiciel de Manifests Professionnel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap');
+        
+        :root {
+            --primary: #3b82f6;
+            --bg-dark: #020617;
+            --discord: #5865F2;
+            --premium: #f59e0b;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-dark);
+            color: #f1f5f9;
+            scroll-behavior: smooth;
+        }
+
+        .glass {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 50%, #1d4ed8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .premium-text {
+            background: linear-gradient(135deg, #fcd34d 0%, #f59e0b 50%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-glow {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, rgba(0,0,0,0) 70%);
+            border-radius: 50%;
+            z-index: -1;
+            top: -200px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .discord-btn {
+            background-color: var(--discord);
+            transition: all 0.3s ease;
+        }
+
+        .discord-btn:hover {
+            background-color: #4752c4;
+            transform: scale(1.02);
+        }
+
+        .premium-card {
+            border: 2px solid var(--premium);
+            position: relative;
+        }
+
+        .premium-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--premium);
+            color: black;
+            padding: 2px 12px;
+            border-radius: 20px;
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .btn-download {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn-download:hover {
+            background: rgba(59, 130, 246, 0.2);
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <div class="hero-glow"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass border-b border-white/5 px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center shadow-lg shadow-blue-500/20">
+                <i class="fas fa-terminal text-white text-xs"></i>
+            </div>
+            <span class="font-extrabold text-xl tracking-tighter uppercase text-white">LUA<span class="text-blue-500">MANIFEST</span></span>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm font-medium text-slate-400">
+            <a href="#logiciel" class="hover:text-white transition">Logiciel</a>
+            <a href="#offres" class="hover:text-white transition">Offres</a>
+            <a href="#processus" class="hover:text-white transition">Achat</a>
+        </div>
+        <a href="https://discord.gg/h3asRWwr7V" target="_blank" class="discord-btn text-white text-sm font-bold px-6 py-2 rounded-full flex items-center gap-2">
+            <i class="fab fa-discord"></i> Rejoindre
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-40 pb-20 px-6 text-center" id="logiciel">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight text-white">
+            Générez vos fichiers <br><span class="gradient-text italic text-white">LUAMANIFEST</span>
+        </h1>
+        <p class="max-w-2xl mx-auto text-slate-400 text-lg md:text-xl mb-10 leading-relaxed">
+            L'outil indispensable pour automatiser vos manifests ManiLua. Interface simplifiée, génération instantanée et compatibilité totale.
+        </p>
+        
+        <div class="max-w-4xl mx-auto relative group">
+            <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-3xl blur opacity-25"></div>
+            <div class="relative glass rounded-3xl p-4 border border-white/10">
+                <div class="bg-[#05070a] rounded-2xl p-8 flex flex-col items-center justify-center border border-white/5 min-h-[350px]">
+                    <i class="fas fa-file-code text-7xl text-blue-500 mb-6"></i>
+                    <h3 class="text-2xl font-bold text-white mb-2 tracking-widest uppercase">LUAMANIFEST ENGINE v1.0</h3>
+                    <p class="text-slate-500 font-mono text-[10px] mt-2 italic tracking-widest">STABLE RELEASE • NO DETECT</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section Offres -->
+    <section id="offres" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4 uppercase tracking-tighter italic text-white">Nos Versions</h2>
+            <p class="text-slate-400 font-medium">Choisissez la puissance de LUAMANIFEST.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <!-- Version Standard -->
+            <div class="glass p-8 rounded-3xl border border-white/5 flex flex-col h-full">
+                <h3 class="text-xl font-bold mb-2 text-blue-400">Version Standard</h3>
+                <p class="text-slate-500 text-sm mb-6 font-medium italic">Générateur de base.</p>
+                <div class="text-3xl font-black mb-8 italic text-white uppercase">GRATUIT</div>
+                <ul class="space-y-4 mb-10 flex-1">
+                    <li class="flex items-center gap-3 text-sm text-slate-300">
+                        <i class="fas fa-check text-blue-500"></i> Générateur de manifests simple
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-slate-300">
+                        <i class="fas fa-check text-blue-500"></i> Interface logicielle (.exe)
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-slate-500 line-through">
+                        <i class="fas fa-times text-red-500/50"></i> Pas de mode Premium Discord
+                    </li>
+                </ul>
+                <!-- ICI : Remplacez TON_LIEN_DIRECT_ICI par le lien de téléchargement (MediaFire, etc.) -->
+                <a href="https://mega.nz/file/i4RVnA7S#FsWhco9GM53lPocVAisq33Nf04JxgG--Lf-IiYfXe5c" target="_blank" class="btn-download w-full text-center text-white font-bold py-3 rounded-xl transition">
+                    <i class="fas fa-download mr-2"></i> Télécharger (Gratuit)
+                </a>
+            </div>
+
+            <!-- Version Premium -->
+            <div class="glass p-8 rounded-3xl premium-card flex flex-col h-full shadow-2xl shadow-orange-900/10 scale-105">
+                <div class="premium-badge italic">Recommandé</div>
+                <h3 class="text-xl font-bold mb-2 premium-text uppercase">LUAMANIFEST Premium</h3>
+                <p class="text-slate-500 text-sm mb-6 font-medium italic">L'outil professionnel sans limites.</p>
+                <div class="text-4xl font-black mb-8 premium-text">20€</div>
+                <ul class="space-y-4 mb-10 flex-1">
+                    <li class="flex items-center gap-3 text-sm text-slate-200 font-semibold">
+                        <i class="fas fa-star text-orange-400"></i> Bypass Sécurité Avancé
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-slate-200 font-semibold">
+                        <i class="fas fa-star text-orange-400"></i> Mode Furtif (Stealth)
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-slate-200 font-semibold">
+                        <i class="fas fa-star text-orange-400"></i> Support Prioritaire 24/7
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-slate-200 font-semibold">
+                        <i class="fas fa-star text-orange-400"></i> Licence à vie incluse
+                    </li>
+                </ul>
+                <a href="https://discord.gg/h3asRWwr7V" target="_blank" class="discord-btn w-full block text-center text-white font-black py-4 rounded-xl uppercase tracking-widest shadow-xl shadow-indigo-900/20">
+                    <i class="fab fa-discord mr-2"></i> Acheter Premium (Discord)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processus -->
+    <section id="processus" class="py-24 px-6 max-w-5xl mx-auto border-t border-white/5">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+            <div class="space-y-4">
+                <div class="w-12 h-12 bg-blue-600/20 rounded-full flex items-center justify-center mx-auto border border-blue-500/20">
+                    <i class="fas fa-download text-blue-500"></i>
+                </div>
+                <h4 class="font-bold text-white uppercase text-sm">Standard : Gratuit</h4>
+                <p class="text-xs text-slate-400 leading-relaxed">Téléchargez immédiatement la version classique du logiciel.</p>
+            </div>
+            <div class="space-y-4">
+                <div class="w-12 h-12 bg-orange-600/20 rounded-full flex items-center justify-center mx-auto border border-orange-500/20">
+                    <i class="fab fa-discord text-orange-500"></i>
+                </div>
+                <h4 class="font-bold text-white uppercase text-sm">Premium : Discord</h4>
+                <p class="text-xs text-slate-400 leading-relaxed">Rejoignez le serveur pour débloquer les fonctions pro via ticket.</p>
+            </div>
+            <div class="space-y-4">
+                <div class="w-12 h-12 bg-green-600/20 rounded-full flex items-center justify-center mx-auto border border-green-500/20">
+                    <i class="fas fa-key text-green-500"></i>
+                </div>
+                <h4 class="font-bold text-white uppercase text-sm">Accès à vie</h4>
+                <p class="text-xs text-slate-400 leading-relaxed">Une fois acheté, le logiciel Premium vous appartient pour toujours.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-white/5 text-center text-slate-500 text-[10px] uppercase tracking-widest font-bold">
+        <p>&copy; 2024 LUAMANIFEST. Logiciel fourni tel quel. Support exclusif sur Discord.</p>
+    </footer>
+
+</body>
+</html>
